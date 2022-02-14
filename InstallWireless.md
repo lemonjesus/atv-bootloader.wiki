@@ -1,4 +1,4 @@
-![http://atv-bootloader.googlecode.com/svn/branches/web_items/internals/BCM94321MC.jpg](http://atv-bootloader.googlecode.com/svn/branches/web_items/internals/BCM94321MC.jpg)
+![https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/internals/BCM94321MC.jpg](https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/internals/BCM94321MC.jpg)
 
 # Enable 802.11 Wireless Networking #
 
@@ -115,11 +115,20 @@ sudo ndiswrapper -m
 
 Example of a DHCP setup for "/etc/network/interfaces"
 ```
-# wireless network interface (DHCP)auto wlan0iface wlan0 inet dhcp
+# wireless network interface (DHCP)
+auto wlan0
+iface wlan0 inet dhcp
 ```
 
 Example of a static IP setup for "/etc/network/interfaces" using WEP
 ```
-# wireless network interface (static)auto wlan0iface wlan0 inet staticwireless-essid MY_ESSIDwireless-key MY_WIRELESS_KEYaddress 192.168.1.22netmask 255.255.255.0gateway 192.168.1.1
+# wireless network interface (static)
+auto wlan0
+iface wlan0 inet static
+wireless-essid MY_ESSID
+wireless-key MY_WIRELESS_KEY
+address 192.168.1.22
+netmask 255.255.255.0
+gateway 192.168.1.1
 ```
 

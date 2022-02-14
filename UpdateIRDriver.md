@@ -24,12 +24,12 @@ For a raw analysis of the [Apple IR remote protocol](http://www.barchard.net/fil
 
 ---
 
-There are other possibilities than using the AppleTV IR remote. As mentioned above, the AppleTV IR receiver is only capable of receiving IR sequences from an Apple IR remote. The IR receiver pre-processes the raw IR data and ignores any other. That leaves three methods for gaining more IR commands. a) use a learning remote and exploit the mutiple UID (as mentioned previously), b) replace the IR controller with a USB based IR receiver or c) use a programmable remote to emulate an Apple IR remote with multiple UIDs. This link describes [using other IR remotes with the AppleTV](Other_IR_Remotes.md).
+There are other possibilities than using the AppleTV IR remote. As mentioned above, the AppleTV IR receiver is only capable of receiving IR sequences from an Apple IR remote. The IR receiver pre-processes the raw IR data and ignores any other. That leaves three methods for gaining more IR commands. a) use a learning remote and exploit the mutiple UID (https://github.com/lemonjesus/atv-bootloader/wiki/as mentioned previously), b) replace the IR controller with a USB based IR receiver or c) use a programmable remote to emulate an Apple IR remote with multiple UIDs. This link describes [using other IR remotes with the AppleTV](Other_IR_Remotes).
 
 
 ---
 
-Contributed by Ben Firshman, [here's an alternate](http://atv-bootloader.googlecode.com/files/appleremote.py-0.1.tar.gz) to using "~/.mythtv/lircrc". This is a python script that enables greater functionality using the Apple IR Remote. It completely replaces using lircrc for control of a MythFrontEnd so make sure "~/.mythtv/lircrc" is removed before installing. Thanks Ben.
+Contributed by Ben Firshman, [here's an alternate](https://web.archive.org/web/20160229085013if_/http://atv-bootloader.googlecode.com/files/appleremote.py-0.1.tar.gz) to using "~/.mythtv/lircrc". This is a python script that enables greater functionality using the Apple IR Remote. It completely replaces using lircrc for control of a MythFrontEnd so make sure "~/.mythtv/lircrc" is removed before installing. Thanks Ben.
 
 
 ---
@@ -185,7 +185,7 @@ begin remote
 end remote
 ```
 
-Append this to your ~/.mythtv/lircrc or use  [Ben's python script](http://atv-bootloader.googlecode.com/files/appleremote.py-0.1.tar.gz)
+Append this to your ~/.mythtv/lircrc or use  [Ben's python script](https://web.archive.org/web/20160229085013if_/http://atv-bootloader.googlecode.com/files/appleremote.py-0.1.tar.gz)
 ```
 #nano ~/.mythtv/lircrc and append
 begin

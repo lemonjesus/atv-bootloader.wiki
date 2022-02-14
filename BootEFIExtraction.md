@@ -7,7 +7,7 @@ During power-on boot, AppleTV EFI firmware finds and executes the file "boot.efi
 scp frontrow@YOUR.IP.ADDRESS.HERE:/System/Library/CoreServices/boot.efi ./
 ```
 
-If you don't have ssh enabled and don't want to open up the AppleTV, the solution is simple, extract it from the AppleTV update. The following instructions detail how to download the AppleTV 2.0.2 update and extract "boot.efi" using "dmg2img". "boot.efi" is the only file required to enable atv-bootloader to boot linux so unless you are interested in building a [patchstick](BuildingPatchstick.md), you can delete the downloaded/converted files.
+If you don't have ssh enabled and don't want to open up the AppleTV, the solution is simple, extract it from the AppleTV update. The following instructions detail how to download the AppleTV 2.0.2 update and extract "boot.efi" using "dmg2img". "boot.efi" is the only file required to enable atv-bootloader to boot linux so unless you are interested in building a [patchstick](https://github.com/lemonjesus/atv-bootloader/wiki/BuildingPatchstick), you can delete the downloaded/converted files.
 
 **This needs to be done using an installed/working Linux distro and not a LiveCD. Some LiveCD distros use unionfs and loopfs does not work under a unionfs mount.**
 

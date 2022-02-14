@@ -1,6 +1,6 @@
 # AppleTV/Linux combo #
 
-Make sure you first [backup](ATVBackup.md) as you will be altering the original AppleTV internal PATA partition structure.
+Make sure you first [backup](https://github.com/lemonjesus/atv-bootloader/wiki/ATVBackup) as you will be altering the original AppleTV internal PATA partition structure.
 
 This take a little setup but might be worth it for some users. I do not recommend this procedure for first time installation of Linux. Installing Linux to a external USB disk is easer.
 
@@ -84,7 +84,7 @@ mkfs.hfsplus -J -v Media /dev/sda4
 mkfs.ext3  -b 4096 -L Linux /dev/sda5
 ```
 
-Follow one of the [install guides at the bottom of the previous page](InstallingLinux.md) and install Linux to /dev/sda5 with swap on /dev/sda6. Remember de-select all  partitons other than sda5 and sda6, install grub and build and run "gptsync" after the install to fix up the MBR so efi firmware is happy.
+Follow one of the [install guides at the bottom of the previous page](https://github.com/lemonjesus/atv-bootloader/wiki/InstallingLinux) and install Linux to /dev/sda5 with swap on /dev/sda6. Remember de-select all  partitons other than sda5 and sda6, install grub and build and run "gptsync" after the install to fix up the MBR so efi firmware is happy.
 
 Make a USB pen drive with just a recovery partition and the contents of recovery.tar.gz. atv-bootloader is just the contents of recovery.tar.gz (note, I am leaving the version number off so I do not have to fix bad links every time the version changes).
 

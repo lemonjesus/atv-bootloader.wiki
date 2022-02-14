@@ -4,7 +4,7 @@ In this guide, we will build an atv-bootloader based USB flash disk that can be 
 
 Since atv-bootloader contains all the disk tools required for creating GPT formatted partitions, one can use it to boot, partition and install Linux with a USB cdrom using only the AppleTV. Of course you do need a working Linux system to first create this USB flash disk.
 
-We need our standard items for creating an AppleTV "Recovery" partition. These are boot.efi, the patched parted and hfs tools. See [extract boot.efi](BootEFIExtraction.md) for boot.efi, [install parted](InstallParted.md) for parted and [install hfs tools](InstallHFSTools.md) for hfs support. Test that you have to correct parted.
+We need our standard items for creating an AppleTV "Recovery" partition. These are boot.efi, the patched parted and hfs tools. See [extract boot.efi](https://github.com/lemonjesus/atv-bootloader/wiki/BootEFIExtraction.md) for boot.efi, [install parted](InstallParted.md) for parted and [install hfs tools](InstallHFSTools) for hfs support. Test that you have to correct parted.
 ```
 parted --version
 
@@ -19,7 +19,7 @@ Written by <http://parted.alioth.debian.org/cgi-bin/trac.cgi/browser/AUTHORS>.
 
 Assuming you have these items extracted/built/installed, let's start.
 
-Create the recovery partition on a USB pen disk, this does not require very much space so 64MB or greater pen drive is fine. I recommend a USB flash disk of 512MB or greater, that way you can also use the same disk to backup the AppleTV. Make sure the USB flash drive is unmounted, most Linux distros will auto-mount USB flash drives. If you have problems partitioning, you might have a [USB flash drive that needs fixing](FixingUSBFlashDrives.md).
+Create the recovery partition on a USB pen disk, this does not require very much space so 64MB or greater pen drive is fine. I recommend a USB flash disk of 512MB or greater, that way you can also use the same disk to backup the AppleTV. Make sure the USB flash drive is unmounted, most Linux distros will auto-mount USB flash drives. If you have problems partitioning, you might have a [USB flash drive that needs fixing](https://github.com/lemonjesus/atv-bootloader/wiki/FixingUSBFlashDrives).
 
 **This guide assumes the device at "/dev/sdb" is the pen drive so remember to adjust this to match your device setup or very bad things will happen**
 
@@ -95,7 +95,7 @@ sudo umount penboot
 
 Boot the AppleTV using the USB pen disk. Remember you have to force a "Recovery Boot" by holding "menu" and "-" buttons down on the Apple IR remote either during power-up or when the AppleTV OS is running.
 
-You should see the kernel boot messages, the ifconfig dump and then a login prompt. Either login (user=root, password=root) using a USB keyboard or telnet in using the listed IP addresses. vi and nano are present as well as the parted and hfs tools for creating AppleTV GPT format partitions. You can also use this disk to [backup the AppleTV](ATVBackup.md) and [manually boot a LiveCD on a USB cdrom](BootingLiveCD.md).
+You should see the kernel boot messages, the ifconfig dump and then a login prompt. Either login (https://github.com/lemonjesus/atv-bootloader/wiki/user=root, password=root) using a USB keyboard or telnet in using the listed IP addresses. vi and nano are present as well as the parted and hfs tools for creating AppleTV GPT format partitions. You can also use this disk to [backup the AppleTV](ATVBackup.md) and [manually boot a LiveCD on a USB cdrom](BootingLiveCD).
 
 Enjoy.
 

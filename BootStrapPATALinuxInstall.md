@@ -1,6 +1,6 @@
 # Partition for Bootstrap Linux Install #
 
-This is the easiest partition method. There are no prep steps. You boot a [CD installer using atv-bootloader](BootingLiveCD.md), then install to the internal PATA disk over-writing everything on it. Make sure you [backup your AppleTV](ATVBackup.md) so you can return to the factory AppleTV OS if desired.
+This is the easiest partition method. There are no prep steps. You boot a [CD installer using atv-bootloader](https://github.com/lemonjesus/atv-bootloader/wiki/BootingLiveCD.md), then install to the internal PATA disk over-writing everything on it. Make sure you [backup your AppleTV](ATVBackup) so you can return to the factory AppleTV OS if desired.
 
 You will need to make sure "com.apple.Boot.plist" on the recovery partition of the USB flash disk has the the atv-boot parameter of "auto"
 ```

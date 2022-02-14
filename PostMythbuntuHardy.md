@@ -113,7 +113,7 @@ Rebuild the initramfs so that the usbhid module options get propagated to the in
 sudo update-initramfs -u
 ```
 
-Now follow the "Setup LIRC" section (half way down the page) [in the old IR Update wiki page](UpdateIRDriver.md). Skip the "Enable usbhid" part as it was already enabled by the modprobe quirk above.
+Now follow the "Setup LIRC" section (https://github.com/lemonjesus/atv-bootloader/wiki/half way down the page) [in the old IR Update wiki page](UpdateIRDriver). Skip the "Enable usbhid" part as it was already enabled by the modprobe quirk above.
 
 
 

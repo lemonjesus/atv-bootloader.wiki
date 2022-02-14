@@ -1,4 +1,4 @@
-![http://atv-bootloader.googlecode.com/svn/branches/web_items/logos/ubuntu.png](http://atv-bootloader.googlecode.com/svn/branches/web_items/logos/ubuntu.png)
+![https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/logos/ubuntu.png](https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/logos/ubuntu.png)
 
 # Install [Ubuntu 7.10 Gutsy](http://www.ubuntu.com/getubuntu/download/) #
 
@@ -97,11 +97,11 @@ sudo reboot
 ```
 
 > Several additional items need to be updated/patched for supporting AppleTV hardware. The following are on separate pages as the procedures are similar for other debian based distributions.
-    * [Update nvidia driver](UpdateNvidiaDriver.md)
-    * [Update audio driver](UpdateAudioDriver.md)
-    * [Update IR driver](UpdateIRDriver.md)
-    * [Update the boot disk MBR with gptsync](UpdateMBR.md)
-    * [Install wireless driver](InstallWireless.md)
+    * [Update nvidia driver](https://github.com/lemonjesus/atv-bootloader/wiki/UpdateNvidiaDriver)
+    * [Update audio driver](https://github.com/lemonjesus/atv-bootloader/wiki/UpdateAudioDriver)
+    * [Update IR driver](https://github.com/lemonjesus/atv-bootloader/wiki/UpdateIRDriver)
+    * [Update the boot disk MBR with gptsync](https://github.com/lemonjesus/atv-bootloader/wiki/UpdateMBR)
+    * [Install wireless driver](https://github.com/lemonjesus/atv-bootloader/wiki/InstallWireless)
 
 > Ok, that was not too hard, reboot to pickup the changes.
 ```

@@ -20,4 +20,4 @@ Broadcom BCM43xx ExpressCard/34 module (BCM94321MC)
 
 ---
 
-[Apple IR Controller Info](ATV_IR_Device.md) -- details on the Apple USB IR Controller.
+[Apple IR Controller Info](https://github.com/lemonjesus/atv-bootloader/wiki/ATV_IR_Device) -- details on the Apple USB IR Controller.

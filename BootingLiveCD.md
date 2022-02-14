@@ -20,11 +20,11 @@ Optional
 # Ubuntu 7.10 Gutsy #
 Let's get started. For this example, we are going to manually boot Ubuntu 7.10 Gutsy LiveCD using atv-bootloader. This guide uses a USB CD/DVD drive but you can boot using the extracted contents of a LiveCD onto a USB flash drive.
 
-On a working Linux system, create a USB flash drive with atv-bootloader installed. You will need to first extract "boot.efi" and build and install parted and hfstools. See [extract boot.efi](BootEFIExtraction.md) for boot.efi, [install parted](InstallParted.md) for parted and [install hfs tools](InstallHFSTools.md) for hfs support].
+On a working Linux system, create a USB flash drive with atv-bootloader installed. You will need to first extract "boot.efi" and build and install parted and hfstools. See [extract boot.efi](https://github.com/lemonjesus/atv-bootloader/wiki/BootEFIExtraction.md) for boot.efi, [install parted](InstallParted.md) for parted and [install hfs tools](InstallHFSTools) for hfs support].
 
-Remember to **[backup the AppleTV](ATVBackup.md)** if you are going to over-write the internal PATA disk. You can use the same USB flash drive for this guide and skip the next section.
+Remember to **[backup the AppleTV](https://github.com/lemonjesus/atv-bootloader/wiki/ATVBackup)** if you are going to over-write the internal PATA disk. You can use the same USB flash drive for this guide and skip the next section.
 
-Once these tools are installed then create just the recovery partition on a USB pen drive, this does not require very much space so 64MB or greater pen drive is fine. I recommend a USB flash disk of 512MB or greater, that way you can also use the same disk to backup the AppleTV. This guide will assume the device at "/dev/sdb" is the pen drive so remember to adjust this to match your setup. If you have problems partitioning, you might have a [USB flash drive that needs fixing](FixingUSBFlashDrives.md).
+Once these tools are installed then create just the recovery partition on a USB pen drive, this does not require very much space so 64MB or greater pen drive is fine. I recommend a USB flash disk of 512MB or greater, that way you can also use the same disk to backup the AppleTV. This guide will assume the device at "/dev/sdb" is the pen drive so remember to adjust this to match your setup. If you have problems partitioning, you might have a [USB flash drive that needs fixing](https://github.com/lemonjesus/atv-bootloader/wiki/FixingUSBFlashDrives).
 ```
 # zero the initial sectors
 sudo dd if=/dev/zero of=/dev/sdb bs=4096 count=1M
@@ -77,7 +77,7 @@ GFXBOOT-BACKGROUND 0xB6875A
 APPEND  file=/cdrom/preseed/ubuntu.seed boot=casper initrd=/casper/initrd.gz quiet splash --
 ```
 
-Now we manually convert isolinux params into kexec params. See this link for more information about [understanding kexec params](Understandingkexec.md).  An important note, the AppleTV does not have a PC BIOS so video console mode changes will not work. With atv-bootlaoder, a "vesafb" will work as a console framebuffer and you should see the kernel boot messages. However, Ubuntu does not include "vesafb" in their initramfs so we will not see kernel boot messages. In addition we need to add "vesa" and change "splash" to "nosplash" to get X11 to come up, here are the resulting kexec params.
+Now we manually convert isolinux params into kexec params. See this link for more information about [understanding kexec params](https://github.com/lemonjesus/atv-bootloader/wiki/Understandingkexec).  An important note, the AppleTV does not have a PC BIOS so video console mode changes will not work. With atv-bootlaoder, a "vesafb" will work as a console framebuffer and you should see the kernel boot messages. However, Ubuntu does not include "vesafb" in their initramfs so we will not see kernel boot messages. In addition we need to add "vesa" and change "splash" to "nosplash" to get X11 to come up, here are the resulting kexec params.
 ```
 kexec --load /cdrom/casper/vmlinuz \
 --initrd=/cdrom/casper/initrd.gz \
@@ -100,7 +100,7 @@ It takes a little practice to get the cursor in the correct place, think a littl
 
 The other way is to open a terminal "Applications -> Accessories -> Terminal". The type "sudo displayconfig-gtk" and this will open the GUI display settings window.
 
-If you have pre-formatted the destination disk, proceed to installing your distro. If not, then you can use the LiveCD to build and install parted and hfstools. See [install parted](InstallParted.md) for parted and [install hfs tools](InstallHFSTools.md) for hfs support].
+If you have pre-formatted the destination disk, proceed to installing your distro. If not, then you can use the LiveCD to build and install parted and hfstools. See [install parted](https://github.com/lemonjesus/atv-bootloader/wiki/InstallParted.md) for parted and [install hfs tools](InstallHFSTools) for hfs support].
 
 Other LiveCD distributions will be similar steps. Extract the default ioslinux settings. Translate to kexec params. Turn off "splash", set "vga=normal" and add "video=vesafb". Then see what happens.
 

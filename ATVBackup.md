@@ -9,9 +9,9 @@ What we do is take advantage of the self-restoring capability that is already bu
 **Warning** You might use "dd" to copy the entire disk but that's a waste of time and storage space and "dd" is not the correct tool to copy GPT format disks. Usage of dd to copy the entire disk is fortuitous, it might work, but CAN fail under certain conditions and is therefore unreliable. Proper GPT format includes a secondary partition map in the ending sectors on the disk. If these sectors do not exist because your destination disk is smaller than your source disk, it will not be present after using "dd". Failure to include the secondary partition map or failure to place it in the proper location will lead to unreliable results. Using "dd" for USB pen drives further flawed by inconstancies in flash based disk geometry. Even for non-GPT format, the use of "dd" can lead to unreliable results when used to image a USB flash based pen drive.
 
 # Backup #
-Let's get started, first build [atv-bootloader on a USB pen disk](LinuxUSBPenBoot.md) with telnet support. You will need a USB flash drive of 512MB or greater. Flash drives of this size are dirt cheap and I recommend buying one specific for this purpose. In addition to the "Recovery" partition that atv-bootloader uses, make a second partition called "backup" that is equal to or greater than 256MB in size. Make this partition "ext3" so the AppleTV EFI firmware ignores it.
+Let's get started, first build [atv-bootloader on a USB pen disk](https://github.com/lemonjesus/atv-bootloader/wiki/LinuxUSBPenBoot) with telnet support. You will need a USB flash drive of 512MB or greater. Flash drives of this size are dirt cheap and I recommend buying one specific for this purpose. In addition to the "Recovery" partition that atv-bootloader uses, make a second partition called "backup" that is equal to or greater than 256MB in size. Make this partition "ext3" so the AppleTV EFI firmware ignores it.
 
-This is the USB flash drive created in [atv-bootloader on a USB pen disk](LinuxUSBPenBoot.md)
+This is the USB flash drive created in [atv-bootloader on a USB pen disk](https://github.com/lemonjesus/atv-bootloader/wiki/LinuxUSBPenBoot)
 ```
 parted -s /dev/sdb unit s print
 
@@ -205,7 +205,7 @@ Still present is the current 2.0.2 update.
 
 So you messed up and did bad things to the internal PATA disk without making a backup. All is not lost. You can save the day by using the AppleTV 2.0.2 update to re-create the AppleTV disk. Do this step on a working Linux box, the proceed to the "Restore" section above.
 
-Start by downloading the update, converting it and mouting. Do this on a working Linux system or LiveCD. We going to use same methods as in [extract "boot.efi"](BootEFIExtraction.md) so see that section if you need to build dmg2img.
+Start by downloading the update, converting it and mouting. Do this on a working Linux system or LiveCD. We going to use same methods as in [extract "boot.efi"](https://github.com/lemonjesus/atv-bootloader/wiki/BootEFIExtraction) so see that section if you need to build dmg2img.
 
 ```
 # download the AppleTV 2.0.2 update

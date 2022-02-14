@@ -1,6 +1,6 @@
 # AppleTV/Linux combo #
 
-Make sure you first [backup](ATVBackup.md) if you intend on changing the original AppleTV internal PATA.
+Make sure you first [backup](https://github.com/lemonjesus/atv-bootloader/wiki/ATVBackup) if you intend on changing the original AppleTV internal PATA.
 
 This take a little setup but might be worth it for some users. I do not recommend this procedure for first time installation of Linux. Installing Linux to a external USB disk is easer and does not require the AppleTV to be opened. Once you open it, Apple can and will void the warrantee.
 

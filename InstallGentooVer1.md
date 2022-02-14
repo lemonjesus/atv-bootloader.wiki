@@ -1,8 +1,8 @@
-![http://atv-bootloader.googlecode.com/svn/branches/web_items/logos/gentoo.jpg](http://atv-bootloader.googlecode.com/svn/branches/web_items/logos/gentoo.jpg)
+![https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/logos/gentoo.jpg](https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/logos/gentoo.jpg)
 
 ## Introduction ##
 
-Make sure you first [backup](ATVBackup.md) if you intend on changing the original AppleTV internal PATA.
+Make sure you first [backup](https://github.com/lemonjesus/atv-bootloader/wiki/ATVBackup) if you intend on changing the original AppleTV internal PATA.
 
 This page describes the process to install Gentoo Linux on an Apple TV device and was contributed by Victor Wodecki.
 
@@ -242,7 +242,7 @@ cd /usr/src/linux
 make mrproper
 ```
 
-At this point, we need a configuration file for the kernel.  [Copy this one](InstallGentooConfigVer1.md) and save it as .config in /usr/src/linux before continuing.  Once that's done:
+At this point, we need a configuration file for the kernel.  [Copy this one](https://github.com/lemonjesus/atv-bootloader/wiki/InstallGentooConfigVer1) and save it as .config in /usr/src/linux before continuing.  Once that's done:
 ```
 make menuconfig
 make && make modules_install
@@ -395,7 +395,7 @@ So now we have the drivers set up, but we still need the userspace tools for WiF
 emerge -v -D wpa_supplicant
 ```
 
-Edit "/etc/wpa\_supplicant/wpa\_supplicant.conf" to look like this (assuming a WPA-PSK [TKIP](TKIP.md) or WPA2-PSK [AES](AES.md) wireless AP):
+Edit "/etc/wpa\_supplicant/wpa\_supplicant.conf" to look like this (https://github.com/lemonjesus/atv-bootloader/wiki/assuming a WPA-PSK [TKIP](TKIP.md) or WPA2-PSK [AES](AES) wireless AP):
 ```
 ctrl_interface=/var/run/wpa_supplicant
 ctrl_interface_group=users

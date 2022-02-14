@@ -1,4 +1,4 @@
-![http://atv-bootloader.googlecode.com/svn/branches/web_items/logos/knoppmyth.png](http://atv-bootloader.googlecode.com/svn/branches/web_items/logos/knoppmyth.png)
+![https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/logos/knoppmyth.png](https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/logos/knoppmyth.png)
 
 # Installing [KnoppMyth](http://mysettopbox.tv/) #
 

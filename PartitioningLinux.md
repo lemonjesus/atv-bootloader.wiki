@@ -2,11 +2,11 @@
 
 **April 27, 2008 - ATV-Bootloader has been updated**
 
-This guide details how to properly create and format the required GPT partitions on the internal PATA disk using a [USB flash drive with atv-bootloader installed](LinuxUSBPenBoot.md). The internal PATA disk is typically "/dev/sdaX" and you can target an external USB disk by change the device "/dev/sdcX", "/dev/sddX", etc). Remember that these instructions are a guide not a script to cut and paste. They will need to be altered (drive identifiers, sector counts, etc) to suite your particular setup.
+This guide details how to properly create and format the required GPT partitions on the internal PATA disk using a [USB flash drive with atv-bootloader installed](https://github.com/lemonjesus/atv-bootloader/wiki/LinuxUSBPenBoot). The internal PATA disk is typically "/dev/sdaX" and you can target an external USB disk by change the device "/dev/sdcX", "/dev/sddX", etc). Remember that these instructions are a guide not a script to cut and paste. They will need to be altered (drive identifiers, sector counts, etc) to suite your particular setup.
 
 
 **WARNING**
-If you are installing to the original AppleTV internal drive, you should [backup the original hard drive](ATVBackup.md).
+If you are installing to the original AppleTV internal drive, you should [backup the original hard drive](https://github.com/lemonjesus/atv-bootloader/wiki/ATVBackup).
 
 # Details #
 
@@ -79,7 +79,8 @@ mkdir /mnt/osboot /mnt/recovery
 
 # mount the partitions
 fsck.hfsplus /dev/sda2
-mount /dev/sda2 /mnt/recoveryfsck.hfsplus /dev/sda3
+mount /dev/sda2 /mnt/recovery
+fsck.hfsplus /dev/sda3
 mount /dev/sda3 /mnt/osboot
 
 # copy atv-bootloader over

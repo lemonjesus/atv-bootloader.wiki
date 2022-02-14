@@ -1,4 +1,4 @@
-![http://atv-bootloader.googlecode.com/svn/branches/web_items/logos/xbmc.png](http://atv-bootloader.googlecode.com/svn/branches/web_items/logos/xbmc.png)
+![https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/logos/xbmc.png](https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/logos/xbmc.png)
 
 # Installing [LiveXBMC](http://xbmc.org/) #
 
@@ -10,7 +10,7 @@ LiveXBMC expects to boot off the first partition so we have run do a modified in
 
 If your USB flash drive auto-mounts, umount it as we will explicitly mount it with this guide
 
-We need our standard items for creating an AppleTV "Recovery" partition. These are boot.efi, the patched parted and hfs tools. See [extract boot.efi](BootEFIExtraction.md) for boot.efi, [install parted](InstallParted.md) for parted and [install hfs tools](InstallHFSTools.md) for hfs support. Test that you have to correct parted.
+We need our standard items for creating an AppleTV "Recovery" partition. These are boot.efi, the patched parted and hfs tools. See [extract boot.efi](https://github.com/lemonjesus/atv-bootloader/wiki/BootEFIExtraction.md) for boot.efi, [install parted](InstallParted.md) for parted and [install hfs tools](InstallHFSTools) for hfs support. Test that you have to correct parted.
 ```
 parted --version
 
@@ -118,7 +118,7 @@ sudo tar -xzf recovery-0.6.tar.gz
 sudo cp -arp recovery/* penboot/
 ```
 
-Remember to copy boot.efi to penboot/. See ["boot.efi" extraction](BootEFIExtraction.md) for details.
+Remember to copy boot.efi to penboot/. See ["boot.efi" extraction](https://github.com/lemonjesus/atv-bootloader/wiki/BootEFIExtraction) for details.
 ```
 sudo cp -ap boot.efi penboot/
 ```

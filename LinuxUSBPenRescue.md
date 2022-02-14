@@ -6,11 +6,11 @@ In this section, we will build an atv-bootloader based USB pen drive that can be
 
 # Details #
 
-We need our standard items for creating an AppleTV recovery partition. These are boot.efi, the patched parted and hfs tools. See [extract boot.efi](BootEFIExtraction.md) for boot.efi, [install parted](InstallParted.md) for parted and [install hfs tools](InstallHFSTools.md) for hfs support].
+We need our standard items for creating an AppleTV recovery partition. These are boot.efi, the patched parted and hfs tools. See [extract boot.efi](https://github.com/lemonjesus/atv-bootloader/wiki/BootEFIExtraction.md) for boot.efi, [install parted](InstallParted.md) for parted and [install hfs tools](InstallHFSTools) for hfs support].
 
 Assuming you have these items extracted/built/installed, let's start.
 
-Create just the recovery partition on a USB pen drive, this does not require very much space so 64MB or greater pen drive is fine. This guide will assume the device at "/dev/sdb" is the pen drive so remember to adjust this to match your setup. Also make sure the USB flash drive is unmounted, most Linux distros will auto-mount USB flash drives. If you have problems partitioning, you might have a [USB flash drive that needs fixing](FixingUSBFlashDrives.md).
+Create just the recovery partition on a USB pen drive, this does not require very much space so 64MB or greater pen drive is fine. This guide will assume the device at "/dev/sdb" is the pen drive so remember to adjust this to match your setup. Also make sure the USB flash drive is unmounted, most Linux distros will auto-mount USB flash drives. If you have problems partitioning, you might have a [USB flash drive that needs fixing](https://github.com/lemonjesus/atv-bootloader/wiki/FixingUSBFlashDrives).
 
 
 ```

@@ -20,27 +20,27 @@ The next issue is that atv-bootloader requires a GPT formatted disk to boot. Thi
 So think about your setup and where you want to place your Linux distribution installation. Your Linux distribution needs to be a 32-bit Intel as the AppleTV uses a Pentium-M processor. If you have questions, ask on the [atv-bootloader discussion group](http://groups.google.com/group/atv-bootloader) and either myself or someone else can assist.
 
 Once you have settled on a plan, do the following before starting any install process;
-  1. [Extract "boot.efi" from the downloadable AppleTV update](BootEFIExtraction.md).
-  1. [Build the atv-bootloader USB flash disk](LinuxUSBPenBoot.md).
-  1. [Backup your AppleTV if you plan on over-writing the internal disk](ATVBackup.md).
+  1. [Extract "boot.efi" from the downloadable AppleTV update](https://github.com/lemonjesus/atv-bootloader/wiki/BootEFIExtraction).
+  1. [Build the atv-bootloader USB flash disk](https://github.com/lemonjesus/atv-bootloader/wiki/LinuxUSBPenBoot).
+  1. [Backup your AppleTV if you plan on over-writing the internal disk](https://github.com/lemonjesus/atv-bootloader/wiki/ATVBackup).
 
 Then choose your install method and prep the partitions. It can be helpful to review the Linux distribution install method below as some have restrictions that will require a specific disk partitioning.
   1. Over-write the existing AppleTV internal disk
-    1. [Format GPT for self boot](PartitioningLinux.md)
-    1. [Format normal and use a USB flash drive to bootstrap](BootStrapPATALinuxInstall.md)
-  1. [Use an external USB disk for Linux](BootableUSBLinuxInstall.md)
+    1. [Format GPT for self boot](https://github.com/lemonjesus/atv-bootloader/wiki/PartitioningLinux)
+    1. [Format normal and use a USB flash drive to bootstrap](https://github.com/lemonjesus/atv-bootloader/wiki/BootStrapPATALinuxInstall)
+  1. [Use an external USB disk for Linux](https://github.com/lemonjesus/atv-bootloader/wiki/BootableUSBLinuxInstall)
   1. Coexist on the internal disk and use a USB flash drive to bootstrap
-    1. [Use replacement internal disk](AlternatePartitioning1.md)
-    1. [Use original internal disk and resize "Media" to make space for Linux](AlternatePartitioning2.md).
+    1. [Use replacement internal disk](https://github.com/lemonjesus/atv-bootloader/wiki/AlternatePartitioning1)
+    1. [Use original internal disk and resize "Media" to make space for Linux](https://github.com/lemonjesus/atv-bootloader/wiki/AlternatePartitioning2).
 
-Armed with these, you can proceed to [booting a LiveCD](BootingLiveCD.md) and installing your Linux distribution. **Warning -- if you are using an LiveCD boot on an existing Windows/Linux system, it is recommended to disconnect or remove power from you existing disks to prevent any possibility of overwriting your existing disks**
-  * [Ubuntu Gutsy](InstallUbuntuGutsy.md)
-  * [Gentoo](InstallGentooVer1.md)
-  * [Mythbuntu (Gutsy/Hardy)](InstallMythBuntu.md)
+Armed with these, you can proceed to [booting a LiveCD](https://github.com/lemonjesus/atv-bootloader/wiki/BootingLiveCD) and installing your Linux distribution. **Warning -- if you are using an LiveCD boot on an existing Windows/Linux system, it is recommended to disconnect or remove power from you existing disks to prevent any possibility of overwriting your existing disks**
+  * [Ubuntu Gutsy](https://github.com/lemonjesus/atv-bootloader/wiki/InstallUbuntuGutsy)
+  * [Gentoo](https://github.com/lemonjesus/atv-bootloader/wiki/InstallGentooVer1)
+  * [Mythbuntu (https://github.com/lemonjesus/atv-bootloader/wiki/Gutsy/Hardy)](InstallMythBuntu)
   * MythDora
-  * [KnoppMyth](InstallKnoppMyth_R5F27.md)
+  * [KnoppMyth](https://github.com/lemonjesus/atv-bootloader/wiki/InstallKnoppMyth_R5F27)
   * miniMyth
-  * [LiveXBMC](InstallLiveXBMC.md)
+  * [LiveXBMC](https://github.com/lemonjesus/atv-bootloader/wiki/InstallLiveXBMC)
 
 
 

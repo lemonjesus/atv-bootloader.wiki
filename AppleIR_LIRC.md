@@ -20,7 +20,7 @@ Now use irrecord to create your lirc.conf from the learning remote. Then you hav
 
 For a raw analysis of the [Apple IR remote protocol](http://www.barchard.net/files/apple_ir_remote_analysis.html). And [web page](http://cweiske.de/tagebuch/Getting%20Apple%20Remote,%20Macbook%20and%20LIRC%20work%20together.htm) that mentions handling the repeat in a different method (I do not think this is relevant anymore due to the lirc repeat patch).
 
-Contributed by Ben Firshman, [here's an alternate](http://atv-bootloader.googlecode.com/files/appleremote.py-0.1.tar.gz) to using "~/.mythtv/lircrc". This is a python script that enables greater functionality using the Apple IR Remote. It completely replaces using lircrc for control of a MythFrontEnd so make sure "~/.mythtv/lircrc" is removed before installing. Thanks Ben.
+Contributed by Ben Firshman, [here's an alternate](https://web.archive.org/web/20160229085013if_/http://atv-bootloader.googlecode.com/files/appleremote.py-0.1.tar.gz) to using "~/.mythtv/lircrc". This is a python script that enables greater functionality using the Apple IR Remote. It completely replaces using lircrc for control of a MythFrontEnd so make sure "~/.mythtv/lircrc" is removed before installing. Thanks Ben.
 
 
 ---
@@ -123,7 +123,7 @@ begin remote
 end remote
 ```
 
-Append this to your ~/.mythtv/lircrc or use  [Ben's python script](http://atv-bootloader.googlecode.com/files/appleremote.py-0.1.tar.gz)
+Append this to your ~/.mythtv/lircrc or use  [Ben's python script](https://web.archive.org/web/20160229085013if_/http://atv-bootloader.googlecode.com/files/appleremote.py-0.1.tar.gz)
 ```
 #nano ~/.mythtv/lircrc and append
 begin

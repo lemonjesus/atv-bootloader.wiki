@@ -1,8 +1,8 @@
 # Build a basic Patchstick #
 
-**[Extract boot.efi](BootEFIExtraction.md)**
+**[Extract boot.efi](https://github.com/lemonjesus/atv-bootloader/wiki/BootEFIExtraction)**
 
-**[Partition for patchstick](PartitioningPatchstick.md)**
+**[Partition for patchstick](https://github.com/lemonjesus/atv-bootloader/wiki/PartitioningPatchstick)**
 
 We have extracted boot.efi and partitioned a USB pen drive with a recovery and second hfsplus partitions using the above links. This guide assumes that the recovery partition is mounted at "/media/Recovery" and the second partition is mounted at "/media/Patchstick".
 

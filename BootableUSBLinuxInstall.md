@@ -4,7 +4,7 @@ A bootable USB drive with partitions per-formatted for a Linux install. You can 
 
 First the organization, We want this to be self contained with atv-bootloader installed on the disk so the disk can boot on the AppleTV. Since this is a USB drive, AppleTV EFI will never check for "EFI or "OSBoot" so we don't need to include them. This means three partitions - our friend "Recovery" with atv-bootloader, "ext3" for the root file system and "swap".
 
-Do this on a working Linux system or a LiveCD. We need our standard items for creating an AppleTV "Recovery" partition. These are boot.efi, the patched parted and hfs tools. See [extract boot.efi](BootEFIExtraction.md) for boot.efi, [install parted](InstallParted.md) for parted and [install hfs tools](InstallHFSTools.md) for hfs support. Test that you have to correct parted.
+Do this on a working Linux system or a LiveCD. We need our standard items for creating an AppleTV "Recovery" partition. These are boot.efi, the patched parted and hfs tools. See [extract boot.efi](https://github.com/lemonjesus/atv-bootloader/wiki/BootEFIExtraction.md) for boot.efi, [install parted](InstallParted.md) for parted and [install hfs tools](InstallHFSTools) for hfs support. Test that you have to correct parted.
 ```
 parted --version
 

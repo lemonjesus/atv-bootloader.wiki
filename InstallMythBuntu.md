@@ -1,4 +1,4 @@
-![http://atv-bootloader.googlecode.com/svn/branches/web_items/logos/mythbuntu.png](http://atv-bootloader.googlecode.com/svn/branches/web_items/logos/mythbuntu.png)
+![https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/logos/mythbuntu.png](https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/logos/mythbuntu.png)
 
 # Install [MythBuntu](http://www.mythbuntu.org/) Gutsy/Hardy #
 
@@ -87,16 +87,16 @@ There are a few things to complete the install once you have Mythbuntu running. 
 
 Several additional items need to be updated/patched for supporting AppleTV hardware. The following are on separate pages as the procedures are similar for other debian based distributions.
   * Mythbuntu Gutsy
-    1. [Update the boot disk MBR with gptsync](UpdateMBR.md)
-    1. [Update IR driver](UpdateIRDriver.md)
-    1. [Update audio driver](UpdateAudioDriver.md)
-    1. [Update nvidia driver](UpdateNvidiaDriver.md)
-    1. [Install wireless driver](InstallWireless.md)
+    1. [Update the boot disk MBR with gptsync](https://github.com/lemonjesus/atv-bootloader/wiki/UpdateMBR)
+    1. [Update IR driver](https://github.com/lemonjesus/atv-bootloader/wiki/UpdateIRDriver)
+    1. [Update audio driver](https://github.com/lemonjesus/atv-bootloader/wiki/UpdateAudioDriver)
+    1. [Update nvidia driver](https://github.com/lemonjesus/atv-bootloader/wiki/UpdateNvidiaDriver)
+    1. [Install wireless driver](https://github.com/lemonjesus/atv-bootloader/wiki/InstallWireless)
 
   * Mythbuntu Hardy
-    1. [Update the boot disk MBR with gptsync](UpdateMBR.md)
-    1. [nvidia, audio and IR fixes](PostMythbuntuHardy.md)
-    1. [Install wireless driver](InstallWireless.md)
+    1. [Update the boot disk MBR with gptsync](https://github.com/lemonjesus/atv-bootloader/wiki/UpdateMBR)
+    1. [nvidia, audio and IR fixes](https://github.com/lemonjesus/atv-bootloader/wiki/PostMythbuntuHardy)
+    1. [Install wireless driver](https://github.com/lemonjesus/atv-bootloader/wiki/InstallWireless)
 
 
 Ok, that was not too hard, reboot to pickup the changes.

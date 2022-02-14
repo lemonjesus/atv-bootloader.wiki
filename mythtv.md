@@ -1,4 +1,4 @@
-![http://atv-bootloader.googlecode.com/svn/branches/web_items/logos/mythtv-logo.jpg](http://atv-bootloader.googlecode.com/svn/branches/web_items/logos/mythtv-logo.jpg)
+![https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/logos/mythtv-logo.jpg](https://raw.githubusercontent.com/lemonjesus/atv-bootloader/web_items/logos/mythtv-logo.jpg)
 
 # MythTV #
 
