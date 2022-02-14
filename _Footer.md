@@ -1,0 +1,1 @@
+Unless otherwise noted, this is a reupload of the atv-bootloader Google Code Wiki when it was exported to GitHub. Credit to the original author `davilla`.
